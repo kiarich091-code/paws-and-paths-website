@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paws & Paths Pet Care | Maplewood & South Orange, NJ</title>
+  <meta name="description" content="Paws & Paths Pet Care provides dog walks, drop-ins, in-home sitting, pack play, and medication support in Maplewood, South Orange, and Essex County, NJ. Call/Text 862-335-7099." />
+
+  <style>
+    :root{
+      --bg:#ffffff;
+      --ink:#151515;
+      --muted:#5b5b5b;
+      --card:#f6f4fb;
+      --border:#e7e2f3;
+      --accent:#7c5cc4; /* lilac-ish */
+      --accent2:#c9b7f3;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink); background:var(--bg); line-height:1.5;
+    }
+    a{color:inherit}
+    .wrap{max-width:1020px; margin:0 auto; padding:24px}
+    .topbar{
+      position:sticky; top:0; background:rgba(255,255,255,.92); backdrop-filter: blur(10px);
+      border-bottom:1px solid var(--border); z-index:20;
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between; gap:16px;
+      max-width:1020px; margin:0 auto; padding:14px 24px;
+    }
+    .brand{
+      display:flex; flex-direction:column; gap:2px;
+    }
+    .brand b{font-size:16px; letter-spacing:.2px}
+    .brand small{color:var(--muted)}
+    .navlinks{
+      display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:flex-end;
+    }
+    .navlinks a{
+      text-decoration:none; padding:8px 10px; border-radius:10px; color:var(--muted);
+    }
+    .navlinks a:hover{background:var(--card); color:var(--ink)}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:12px 14px; border-radius:12px; border:1px solid var(--border);
+      background:var(--ink); color:#fff; text-decoration:none; font-weight:600;
+    }
+    .btn:hover{opacity:.92}
+    .btn.secondary{
+      background:transparent; color:var(--ink); border:1px solid var(--border);
+    }
+    .hero{
+      padding:38px 0 18px;
+      background: radial-gradient(900px 220px at 30% -10%, rgba(124,92,196,.25), transparent 70%),
+                  radial-gradient(700px 200px at 80% 0%, rgba(201,183,243,.35), transparent 65%);
+      border-bottom:1px solid var(--border);
+    }
+    .grid{
+      display:grid; gap:18px;
+      grid-template-columns: 1.2fr .8fr;
+      align-items:start;
+    }
+    @media (max-width: 900px){
+      .grid{grid-template-columns:1fr}
+      .nav{align-items:flex-start}
+    }
+    h1{margin:0 0 10px; font-size:42px; line-height:1.1}
+    .tagline{font-size:18px; color:var(--muted); margin:0 0 18px}
+    .pillrow{display:flex; flex-wrap:wrap; gap:10px; margin:14px 0 18px}
+    .pill{
+      padding:8px 10px; border-radius:999px; background:rgba(124,92,196,.10);
+      border:1px solid var(--border); color:#3b2b63; font-weight:600; font-size:13px;
+    }
+    .card{
+      background:var(--card); border:1px solid var(--border); border-radius:16px;
+      padding:18px;
+    }
+    .card h3{margin:0 0 8px}
+    .card p{margin:0; color:var(--muted)}
+    section{padding:26px 0}
+    h2{font-size:26px; margin:0 0 10px}
+    .muted{color:var(--muted)}
+    .two{
+      display:grid; gap:16px; grid-template-columns: 1fr 1fr;
+    }
+    @media (max-width: 900px){ .two{grid-template-columns:1fr} }
+    .service{
+      border:1px solid var(--border); background:#fff; border-radius:16px; padding:16px;
+    }
+    .service h3{margin:0 0 6px}
+    .service ul{margin:10px 0 0; padding-left:18px; color:var(--muted)}
+    .price{
+      font-weight:800; color:var(--ink);
+      display:inline-block; margin-top:8px;
+      padding:6px 10px; border-radius:12px; border:1px solid var(--border);
+      background:rgba(201,183,243,.25);
+    }
+    table{
+      width:100%; border-collapse:separate; border-spacing:0; overflow:hidden;
+      border-radius:14px; border:1px solid var(--border);
+      background:#fff;
+    }
+    th, td{
+      padding:12px 12px; border-bottom:1px solid var(--border); text-align:left;
+    }
+    th{background:rgba(124,92,196,.08)}
+    tr:last-child td{border-bottom:none}
+    footer{
+      border-top:1px solid var(--border); padding:18px 0 34px; color:var(--muted);
+    }
+    .cta{
+      display:flex; flex-wrap:wrap; gap:12px; align-items:center; margin-top:14px;
+    }
+    .small{font-size:13px}
+    .notice{border-left:4px solid var(--accent); padding-left:12px}
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="nav">
+      <div class="brand">
+        <b>Paws &amp; Paths Pet Care</b>
+        <small>Maplewood • South Orange • Essex County, NJ</small>
+      </div>
+
+      <div class="navlinks">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#how">How it works</a>
+        <a href="#contact">Contact</a>
+        <a href="https://instagram.com/paws_pathspetcare" target="_blank">@paws_pathspetcare</a>
+	<a class="btn" href="tel:+18623357099">Call/Text: (862) 335-7099</a>
+      </div>
+    </div>
+  </divstyle>
+
+  <header class="hero">
+    <div class="wrap grid">
+      <div>
+        <h1>Paws &amp; Paths Pet Care</h1>
+        <p class="tagline">Where we believe your pets deserve the best.</p>
+
+        <div class="pillrow">
+          <span class="pill">Dog Walks</span>
+          <span class="pill">Drop-Ins</span>
+          <span class="pill">In-Home Sitting</span>
+          <span class="pill">Pack Play</span>
+          <span class="pill">Medication Support</span>
+        </div>
+
+        <p class="muted">
+          Dependable, loving care with clear communication and updates after every visit.
+          Serving Maplewood, South Orange, and surrounding Essex County.
+        </p>
+
+        <div class="cta">
+          <a class="btn" href="tel:+18623357099">Call/Text (862) 335-7099</a>
+          <a class="btn secondary" href="#pricing">See pricing</a>
+        </div>
+
+        <p class="small muted" ="margin-top:12px;">
+          Tip: Add your Instagram + email later if you want — this page is built to grow with you.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Quick info</h3>
+        <p><b>Service Area:</b> Maplewood, South Orange &amp; nearby Essex County</p>
+        <p style="margin-top:10px;"><b>Phone:</b> <a href="tel:+18623357099">(862) 335-7099</a></p>
+        <p style="margin-top:10px;" class="notice"><b>Updates included:</b> notes + photos/videos (when possible)</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+
+    <section id="services">
+      <h2>Services</h2>
+      <p class="muted">Choose what fits your pet’s routine — from quick breaks to full in-home care.</p>
+
+      <div class="two" style="margin-top:14px;">
+        <div class="service">
+          <h3>Dog Walks</h3>
+          <p class="muted">Reliable walks tailored to your pup’s energy level.</p>
+          <span class="price">20–30 min: $30 • 45–60 min: $45</span>
+        </div>
+
+        <div class="service">
+          <h3>Drop-Ins</h3>
+          <p class="muted">Potty breaks, feeding, playtime, and updates.</p>
+          <span class="price">$35 per visit</span>
+        </div>
+
+        <div class="service">
+          <h3>In-Home Sitting</h3>
+          <p class="muted">Comfort of home with consistent care and a calm routine.</p>
+          <span class="price">From $125 per calendar day</span>
+          <ul>
+            <li>One dog: $125 per calendar day</li>
+            <li>Two dogs: $160 per calendar day</li>
+            <li>Three dogs: $225 per calendar day</li>
+          </ul>
+        </div>
+
+        <div class="service">
+          <h3>Pack Play</h3>
+          <p class="muted">Social time and movement with safety in mind.</p>
+          <span class="price">1 hour: $35 • 2 hours: $50</span>
+        </div>
+
+        <div class="service">
+          <h3>Medication Support</h3>
+          <p class="muted">Experience with routines and detailed notes.</p>
+          <span class="price">$40 per visit</span>
+        </div>
+
+      </div>
+    </section>
+
+    <section id="pricing">
+      <h2>Pricing</h2>
+      <p class="muted">Transparent pricing — reach out for custom schedules or multi-visit requests.</p>
+
+      <div style="margin-top:14px;">
+        <table aria-label="Pricing table">
+          <thead>
+            <tr>
+              <th>Service</th>
+              <th>Duration / Details</th>
+              <th>Price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><b>Dog Walk</b></td>
+              <td>20–30 minutes</td>
+              <td>$30</td>
+            </tr>
+            <tr>
+              <td><b>Dog Walk</b></td>
+              <td>45 minutes – 1 hour</td>
+              <td>$45</td>
+            </tr>
+            <tr>
+              <td><b>Drop-In</b></td>
+              <td>Potty break, feeding, playtime + updates</td>
+              <td>$35</td>
+            </tr>
+            <tr>
+              <td><b>In-Home Sitting</b></td>
+              <td>1 dog (per calendar day)</td>
+              <td>$125</td>
+            </tr>
+            <tr>
+              <td><b>In-Home Sitting</b></td>
+              <td>2 dogs (per calendar day)</td>
+              <td>$160</td>
+            </tr>
+            <tr>
+              <td><b>In-Home Sitting</b></td>
+              <td>3 dogs (per calendar day)</td>
+              <td>$225</td>
+            </tr>
+            <tr>
+              <td><b>Pack Play</b></td>
+              <td>1 hour</td>
+              <td>$35</td>
+            </tr>
+            <tr>
+              <td><b>Pack Play</b></td>
+              <td>2 hours</td>
+              <td>$50</td>
+            </tr>
+            <tr>
+              <td><b>Medication Support</b></td>
+              <td>Per visit</td>
+              <td>$40</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="small muted" style="margin-top:10px;">
+        Rates shown as provided. Add-ons (extra pets, extended care, holidays) can be listed here anytime.
+      </p>
+    </section>
+
+    <section id="how">
+      <h2>How it works</h2>
+      <div class="two" style="margin-top:14px;">
+        <div class="card">
+          <h3>1) Reach out</h3>
+          <p>Call or text <b>(862) 335-7099</b> with your pet’s needs, schedule, and location.</p>
+        </div>
+        <div class="card">
+          <h3>2) Meet &amp; greet</h3>
+          <p>We’ll go over routines, keys/access, safety notes, and anything that helps your pet feel secure.</p>
+        </div>
+        <div class="card">
+          <h3>3) Care + updates</h3>
+          <p>You’ll receive visit notes and updates, with photos/videos when possible.</p>
+        </div>
+        <div class="card">
+          <h3>4) Ongoing support</h3>
+          <p>Need recurring walks or a rotating schedule? We’ll set it up and keep it consistent.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p class="muted">Fastest way to book: call/text. You can also add a contact form later.</p>
+
+      <div class="card" style="margin-top:14px;">
+        <h3>Call/Text</h3>
+        <p style="font-size:18px; margin-top:6px;">
+          <a class="btn" href="tel:+18623357099">Call/Text (862) 335-7099</a>
+        </p>
+        <p class="small muted" style="margin-top:10px;">
+          When texting, include: your town, pet type/breed, dates/times, and which service you want.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:space-between; align-items:center;">
+        <div>© <span id="y"></span> Paws &amp; Paths Pet Care</div>
+        <div class="small">Maplewood • South Orange • Essex County, NJ</div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
